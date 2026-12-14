@@ -1,4 +1,5 @@
-# Exact minimum vertex cover, bitmask branch and bound.
+# Exact minimum vertex cover, bitmask branch and bound (revised after
+# timing the practice test: leaf reduction + matching bound prune well).
 # Reductions: isolated vertices drop, a leaf forces its neighbour in.
 # Branch on a max-degree vertex v: take v, or take all of N(v).
 # Lower bound: greedy maximal matching. Upper bound: greedy cover.
