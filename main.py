@@ -93,3 +93,4 @@ def main():
     os.makedirs('/output',exist_ok=True)
     open('/output/'+inp[:-2]+'out','w').write('\n'.join(out)+'\n')
 main()
+
